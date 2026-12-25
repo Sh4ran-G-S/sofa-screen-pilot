@@ -2,46 +2,44 @@
 @tailwind components;
 @tailwind utilities;
 
-/* RGB channels so tailwind.config.ts can add alpha; lib/theme.ts mirrors them as hex. iOS system colors, with the
-   accents from Apple's increased-contrast set and a darker light muted text so every pairing clears 4.5:1. */
 @layer base {
   :root {
-    --background: 242 242 247;
-    --foreground: 0 0 0;
+    --background: 241 246 250;
+    --foreground: 7 19 29;
     --card: 255 255 255;
-    --card-foreground: 0 0 0;
-    --primary: 0 64 221;
+    --card-foreground: 7 19 29;
+    --primary: 0 119 200;
     --primary-foreground: 255 255 255;
-    --secondary: 229 229 234;
-    --secondary-foreground: 0 0 0;
-    --muted: 229 229 234;
-    --muted-foreground: 92 92 97;
-    --destructive: 215 0 21;
-    --destructive-foreground: 255 255 255;
-    --border: 231 231 232;
-    --input: 229 229 234;
+    --secondary: 231 238 244;
+    --secondary-foreground: 7 19 29;
+    --muted: 231 238 244;
+    --muted-foreground: 83 104 120;
+    --destructive: 180 35 45;
+    --destructive-foreground: 252 232 231;
+    --border: 219 229 237;
+    --input: 231 238 244;
   }
 
   .dark:root {
-    --background: 0 0 0;
-    --foreground: 255 255 255;
-    --card: 28 28 30;
-    --card-foreground: 255 255 255;
-    --primary: 64 156 255;
-    --primary-foreground: 0 0 0;
-    --secondary: 44 44 46;
-    --secondary-foreground: 255 255 255;
-    --muted: 44 44 46;
-    --muted-foreground: 152 152 157;
-    --destructive: 255 69 58;
-    --destructive-foreground: 0 0 0;
-    --border: 56 56 58;
-    --input: 44 44 46;
+    --background: 8 13 18;
+    --foreground: 244 247 250;
+    --card: 17 25 34;
+    --card-foreground: 244 247 250;
+    --primary: 72 183 255;
+    --primary-foreground: 5 16 28;
+    --secondary: 27 41 54;
+    --secondary-foreground: 220 231 241;
+    --muted: 27 41 54;
+    --muted-foreground: 155 172 188;
+    --destructive: 216 88 88;
+    --destructive-foreground: 255 255 255;
+    --border: 38 51 64;
+    --input: 27 41 54;
+    --accent: 32 55 75;
+    --accent-foreground: 244 247 250;
   }
 }
 
-/* react-native-web lets Text flex-shrink (native Yoga does not), so a one-line
-   tab label in the fixed-height tab item gets squeezed and clips its glyphs. */
 [role="tablist"] [role="tab"] > div[dir] {
   flex-shrink: 0;
 }
