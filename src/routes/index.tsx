@@ -33,14 +33,14 @@ function Index() {
               Connect your Android phone to the Windows laptop behind your display. Navigate, play or pause, and change volume from the sofa.
             </p>
             <a
-              href="/downloads/Start-TVRemote.ps1"
-              download="Start-TVRemote.ps1"
+              href="/downloads/Sofa-Remote-Windows.zip"
+              download="Sofa-Remote-Windows.zip"
               className="mt-9 inline-flex min-h-[56px] items-center justify-center gap-3 rounded-xl bg-primary px-6 text-sm font-semibold text-primary-foreground transition-colors hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             >
               Download Windows helper
               <span aria-hidden="true" className="text-lg leading-none">↓</span>
             </a>
-            <p className="mt-4 text-sm text-muted-foreground">No account. No internet pairing. Just one shared Wi-Fi network.</p>
+            <p className="mt-4 max-w-md text-sm leading-6 text-muted-foreground">No account or internet pairing. Your phone and laptop stay on one private Wi-Fi network. If Windows asks, allow Private networks only.</p>
           </div>
 
           <aside className="rounded-3xl border border-border bg-card p-6 sm:p-8" aria-label="Setup steps">

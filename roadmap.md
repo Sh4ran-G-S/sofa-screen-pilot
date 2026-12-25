@@ -1,2 +1,2 @@
 # Open tasks
-- Build the Android remote, laptop pairing page, and Windows control helper. Scope: whole Windows laptop; pairing range is awaiting the user's choice.
+- Test the website download and phone Quick view, then note that Windows execution and a real Android-device pairing still need owner testing if unavailable here.
